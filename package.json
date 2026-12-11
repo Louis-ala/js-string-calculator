@@ -1,0 +1,22 @@
+{
+  "name": "js-string-calculator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Louis-ala/js-string-calculator.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Louis-ala/js-string-calculator/issues"
+  },
+  "homepage": "https://github.com/Louis-ala/js-string-calculator#readme",
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
